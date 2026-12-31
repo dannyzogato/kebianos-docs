@@ -1,0 +1,11 @@
+{
+  "name": "docs",
+  "compatibility_date": "2026-12-31",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "docs.kebianos.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./site"
+  }
+}
