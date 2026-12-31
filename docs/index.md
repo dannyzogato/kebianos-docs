@@ -3,7 +3,7 @@
 Kebian OS es una distribución de escritorio basada en **Debian GNU/Linux 13 (Trixie)**, con KDE Plasma y un instalador basado en Calamares. El proyecto mantiene una imagen live, paquetes Debian propios y un repositorio APT cuya suite se llama `penguin`.
 
 - Sitio del proyecto: [kebianos.com](https://kebianos.com/)
-- Código y reportes: [organización KebianOS-Fundation en GitHub](https://github.com/KebianOS-Fundation)
+- Código y reportes: [organización KebianOS-Fundation en GitHub](https://github.com/KebianOS-Foundation)
 - [Catálogo de paquetes y guía de APT](paquetes-deb)
 - [Crear un workflow de GitHub Actions y notificar a Discord](crear-un-workflow)
 - [Documentación del proyecto](Documentacion-de-Kebian-OS)
