@@ -1,0 +1,8 @@
+site_name: Documentacion de KebianOS
+site_url: https://docs.kebianos.com
+
+theme:
+    name: material
+    language: es
+    palette:
+        scheme: slate
