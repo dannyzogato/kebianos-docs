@@ -98,6 +98,7 @@ Los logos de Kebian OS fueron hechos a mucha prisa y aún es susceptible a cambi
     <img src="/img/logo.png" alt="logokebianos-1.0" width="150px">
 </p>
 
+
 ese es el logo que contiene el branding de el instalador y el que va a ver tanto en el boot de la USB como en todo el instalador de calamares
 
 ## Contenido y scripts
