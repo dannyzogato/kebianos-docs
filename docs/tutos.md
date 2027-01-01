@@ -2,4 +2,5 @@
 # Tutoriales
 
 Indice:
-- Creasion de paquetes [deb](tutos/deb)
+
+- Creasion de paquetes [deb](/tutos/deb)
