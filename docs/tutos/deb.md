@@ -206,6 +206,8 @@ Ahora si podremos compilar y esta es mi parte favorita, abramos una terminal en 
 debuild -us -uc
 ```
 
+## Compilacion
+
 Si lo hicimos bien, deberiamos de tener una salida como esta:
 
 ```
