@@ -4,10 +4,10 @@ Kebian OS es una distribución de escritorio basada en **Debian GNU/Linux 13 (Tr
 
 - Sitio del proyecto: [kebianos.com](https://kebianos.com/)
 - Código y reportes: [KebianOS Group en GitHub](https://github.com/KebianOS-Group)
-- [Catálogo de paquetes y guía de APT](paquetes-deb)
-- [Creación de un workflow de GitHub Actions y notificar a Discord](crear-un-workflow)
+- [Catálogo de paquetes y guía de APT](paquetes-deb.md)
+- [Creación de un workflow de GitHub Actions y notificar a Discord](/tutos/crear-un-workflow.md)
 - [Documentación del proyecto](Documentacion-de-Kebian-OS)
-- [Tutoriales](tutos)
+- [Tutoriales](/tutos/tutos.md)
 
 ## Primeros pasos
 

@@ -95,7 +95,7 @@ podrás ver que algunos archivos dicen `debian`, es porque usé la misma configu
 ## Logos
 Los logos de Kebian OS fueron hechos a mucha prisa y aún es susceptible a cambios, está en su versión más temprana y prácticamente podría decirse que el estado actual es su versión 1.0 de el logo (si se declarara por versiones claro) el siguiente logo es el más actual:
 <p align="center">
-    <img src="./img/logo.png" alt="logokebianos-1.0" width="150px">
+    <img src="/img/logo.png" alt="logokebianos-1.0" width="150px">
 </p>
 
 ese es el logo que contiene el branding de el instalador y el que va a ver tanto en el boot de la USB como en todo el instalador de calamares
